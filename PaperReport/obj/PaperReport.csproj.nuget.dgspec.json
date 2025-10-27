@@ -1,0 +1,212 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\e3bauer\\source\\repos\\Eedz\\PaperReport\\PaperReport\\PaperReport.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCProductsDataAccess\\ITCProductsDataAccess\\ITCProductsDataAccess.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCProductsDataAccess\\ITCProductsDataAccess\\ITCProductsDataAccess.csproj",
+        "projectName": "ITCProductsDataAccess",
+        "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCProductsDataAccess\\ITCProductsDataAccess\\ITCProductsDataAccess.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj": {
+                "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj",
+        "projectName": "ITCTypeLib",
+        "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\OpenXMLHelper.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\OpenXMLHelper.csproj",
+        "projectName": "OpenXMLHelper",
+        "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\OpenXMLHelper.csproj",
+        "packagesPath": "C:\\Users\\e3bauer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\e3bauer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "dependencies": {
+            "DocumentFormat.OpenXml": {
+              "target": "Package",
+              "version": "[2.20.0, )"
+            },
+            "HtmlAgilityPack": {
+              "target": "Package",
+              "version": "[1.11.61, )"
+            },
+            "HtmlToOpenXml.dll": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IO.FileSystem.Primitives": {
+              "target": "Package",
+              "version": "[4.3.0, )"
+            },
+            "System.IO.Packaging": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "System.Management.Automation.dll": {
+              "target": "Package",
+              "version": "[10.0.10586, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    },
+    "C:\\Users\\e3bauer\\source\\repos\\Eedz\\PaperReport\\PaperReport\\PaperReport.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\PaperReport\\PaperReport\\PaperReport.csproj",
+        "projectName": "PaperReport",
+        "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\PaperReport\\PaperReport\\PaperReport.csproj",
+        "packagesPath": "C:\\Users\\e3bauer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\PaperReport\\PaperReport\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\e3bauer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCProductsDataAccess\\ITCProductsDataAccess\\ITCProductsDataAccess.csproj": {
+                "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCProductsDataAccess\\ITCProductsDataAccess\\ITCProductsDataAccess.csproj"
+              },
+              "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj": {
+                "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\ITCTypeLib\\ITCTypeLib\\ITCTypeLib.csproj"
+              },
+              "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\OpenXMLHelper.csproj": {
+                "projectPath": "C:\\Users\\e3bauer\\source\\repos\\Eedz\\OpenXMLHelper\\OpenXMLHelper\\OpenXMLHelper.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

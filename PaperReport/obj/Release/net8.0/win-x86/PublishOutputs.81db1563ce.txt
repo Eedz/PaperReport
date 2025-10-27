@@ -1,0 +1,11 @@
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\PaperReport.pdb
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\numbering.xml
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\PaperReport.dll.config
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\sni.dll
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\ITCProductsDataAccess.pdb
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\ITCTypeLib.pdb
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\OpenXMLHelper.pdb
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\OpenXMLHelper.dll.config
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\Dapper.xml
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\Dapper.Contrib.xml
+\\psychfile\psych$\psych-lab-gfong\ITC Database\Apps\PaperReport2\PaperReport.exe
