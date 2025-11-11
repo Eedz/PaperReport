@@ -973,7 +973,9 @@ namespace PaperReport
 
             AddStylesPart(doc);
 
-            XMLUtilities.AddNumberingPart(doc.MainDocumentPart);
+            AddNumberingPart(doc.MainDocumentPart);
+
+
             numberingPart = doc.MainDocumentPart.NumberingDefinitionsPart;
 
             //AddHyperlinkPart(doc);
@@ -987,6 +989,18 @@ namespace PaperReport
             sectionProps.Append(pageMargin);
             body.Append(sectionProps);
             return doc;
+        }
+
+        public static void AddNumberingPart(MainDocumentPart part)
+        {
+            NumberingDefinitionsPart numberingPart;
+            numberingPart = part.AddNewPart<NumberingDefinitionsPart>("NumberingPart1");
+            string folder = AppContext.BaseDirectory;
+            using (StreamReader streamReader = new StreamReader(folder + "\\numbering.xml"))
+            using (StreamWriter streamWriter = new StreamWriter(numberingPart.GetStream(FileMode.Create)))
+            {
+                streamWriter.Write(streamReader.ReadToEnd());
+            }
         }
 
         public static void AddStylesPart(WordprocessingDocument doc)
